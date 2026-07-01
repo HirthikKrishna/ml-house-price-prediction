@@ -124,10 +124,3 @@ docker run -p 8000:8000 housing-api
 - Add model evaluation metrics to the UI
 - Replace dataset with a business-focused use case
 
----
-
-## 👤 Author
-
-**Ahmad Issa**  
-Machine Learning Engineer | AI & Data Science  
-[GitHub](https://github.com/issa89ai) · [LinkedIn](https://linkedin.com/in/ahmadissa)
